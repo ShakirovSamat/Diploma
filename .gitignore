@@ -1,0 +1,28 @@
+# macOS
+.DS_Store
+
+# Obsidian
+notes/.obsidian/workspace.json
+notes/.obsidian/workspaces.json
+notes/.obsidian/plugins/
+notes/.trash/
+
+# LaTeX
+*.aux
+*.log
+*.out
+*.toc
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.bbl
+*.blg
+*.bcf
+*.run.xml
+
+# Build
+thesis/build/
+
+# Secrets
+.env
+.env.*
